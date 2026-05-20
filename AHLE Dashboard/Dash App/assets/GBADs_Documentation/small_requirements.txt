@@ -5,7 +5,7 @@ dash-auth==1.4.1
 itsdangerous==2.0.1
 geopandas==0.12.2
 MarkupSafe==2.1.1
-Jinja2==3.0.3
+Jinja2==3.1.6
 jinja2-time==0.2.0
 Werkzeug==2.0.3
 numpy==1.21.5
